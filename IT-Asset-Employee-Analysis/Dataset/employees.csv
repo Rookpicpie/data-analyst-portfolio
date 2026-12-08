@@ -1,0 +1,101 @@
+employee_id,employee_name,department,job_title,location,joining_date,employment_status,email
+EMP001,Krishna Malhotra,IT,Coordinator,Delhi,2023-03-12,Active,employee001@example.com
+EMP002,Ira Rao,IT,Associate,Delhi,2022-10-13,Active,employee002@example.com
+EMP003,Riya Jain,Sales,Executive,Faridabad,2025-04-10,Active,employee003@example.com
+EMP004,Ishaan Gupta,Finance,Specialist,Faridabad,2022-07-06,Active,employee004@example.com
+EMP005,Vihaan Gupta,Operations,Coordinator,Noida,2026-06-11,Active,employee005@example.com
+EMP006,Avni Verma,,Manager,Faridabad,2025-05-05,Inactive,employee006@example.com
+EMP007,Kiara Yadav,Finance,Specialist,Gurugram,2025-10-25,Active,employee007@example.com
+EMP008,Riya Yadav,Operations,Coordinator,Delhi,2022-08-17,Active,employee008@example.com
+EMP009,Reyansh Rao,HR,Analyst,Delhi,2024-10-22,Active,employee009@example.com
+EMP010,Kiara Verma,Sales,Coordinator,Delhi,2025-08-01,Active,employee010@example.com
+EMP011,Krishna Gupta,Operations,Executive,Noida,2025-01-09,Inactive,employee011@example.com
+EMP012,Kiara Sharma,Finance,Specialist,Delhi,2024-09-27,Active,employee012@example.com
+EMP013,Diya Yadav,Operations,Associate,Gurugram,2023-05-09,Active,employee013@example.com
+EMP014,Aditya Verma,Operations,Coordinator,Faridabad,2026-07-30,Active,employee014@example.com
+EMP015,Riya Gupta,Operations,Associate,Faridabad,2025-01-30,Active,employee015@example.com
+EMP016,Kiara Malhotra,IT,Manager,Noida,2025-01-09,Active,employee016@example.com
+EMP017,Krishna Yadav,IT,Manager,Delhi,2024-06-16,On Leave,employee017@example.com
+EMP018,Saanvi Verma,Sales,Associate,Noida,2022-05-12,Active,employee018@example.com
+EMP019,Meera Jain,Operations,Associate,Noida,2022-01-15,Active,employee019@example.com
+EMP020,Vivaan Singh,IT,Analyst,Gurugram,2023-11-08,Active,employee020@example.com
+EMP021,Ishaan Yadav,IT,Coordinator,Faridabad,2023-03-15,Active,employee021@example.com
+EMP022,Meera Malhotra,HR,Manager,Noida,2026-05-26,Active,employee022@example.com
+EMP023,Aadhya Singh,IT,Analyst,Gurugram,2025-09-11,Active,employee023@example.com
+EMP024,Aadhya Kumar,Sales,Manager,Gurugram,2025-10-11,Active,employee024@example.com
+EMP025,Vihaan Sharma,Sales,Manager,Delhi,2026-06-28,Active,employee025@example.com
+EMP026,Ishaan Singh,IT,Associate,Faridabad,2022-10-15,Active,employee026@example.com
+EMP027,Shaurya Rao,Sales,Associate,Gurugram,2024-06-26,Active,employee027@example.com
+EMP028,Riya Verma,,Analyst,Gurugram,2022-07-11,On Leave,employee028@example.com
+EMP029,Ishaan Gupta,Sales,Manager,Faridabad,2024-09-12,Active,employee029@example.com
+EMP030,Ira Sharma,IT,Associate,Faridabad,2022-01-05,Inactive,employee030@example.com
+EMP031,Shaurya Rao,Finance,Executive,Faridabad,2025-11-27,Inactive,employee031@example.com
+EMP032,Riya Rao,IT,Associate,Noida,2023-08-31,Active,employee032@example.com
+EMP033,Vivaan Malhotra,Operations,Coordinator,Gurugram,2026-03-12,Active,employee033@example.com
+EMP034,Vivaan Malhotra,Operations,Manager,Noida,2022-04-27,Inactive,employee034@example.com
+EMP035,Aditya Gupta,Operations,Analyst,Gurugram,2025-10-14,Active,employee035@example.com
+EMP036,Ira Verma,IT,Specialist,Noida,2025-03-31,Active,employee036@example.com
+EMP037,Avni Verma,Sales,Manager,Delhi,2023-06-19,Active,employee037@example.com
+EMP038,Ananya Singh,Operations,Executive,Faridabad,2022-09-26,Active,employee038@example.com
+EMP039,Atharv Rao,Sales,Executive,Gurugram,2022-01-20,Active,employee039@example.com
+EMP040,Meera Verma,Finance,Analyst,Noida,2024-11-02,Active,employee040@example.com
+EMP041,Diya Verma,IT,Associate,Delhi,2023-08-07,Active,employee041@example.com
+EMP042,Riya Yadav,HR,Specialist,Gurugram,2025-09-29,Active,employee042@example.com
+EMP043,Atharv Verma,IT,Associate,Delhi,2022-08-25,On Leave,employee043@example.com
+EMP044,Riya Gupta,IT,Executive,Delhi,2025-05-23,Active,employee044@example.com
+EMP045,Ananya Singh,HR,Coordinator,Delhi,2024-11-01,Active,employee045@example.com
+EMP046,Vivaan Verma,Operations,Coordinator,Faridabad,2026-08-26,Active,employee046@example.com
+EMP047,Aarav Mehta,Operations,Associate,Delhi,2022-11-27,Active,employee047@example.com
+EMP048,Riya Kumar,Operations,Specialist,Gurugram,2022-08-18,Active,employee048@example.com
+EMP049,Arjun Jain,Finance,Analyst,Delhi,2025-04-07,Active,employee049@example.com
+EMP050,Aadhya Gupta,IT,Analyst,Delhi,2024-01-17,On Leave,employee050@example.com
+EMP051,Vivaan Mehta,Sales,Associate,Noida,2025-09-27,Active,employee051@example.com
+EMP052,Riya Kumar,IT,Specialist,Noida,2023-04-30,Active,employee052@example.com
+EMP053,Reyansh Kumar,Finance,Analyst,Noida,2026-02-17,On Leave,employee053@example.com
+EMP054,Aadhya Singh,Operations,Executive,Noida,2026-06-01,Active,employee054@example.com
+EMP055,Ira Sharma,HR,Manager,Noida,2023-02-13,Active,employee055@example.com
+EMP056,Saanvi Mehta,IT,Executive,Noida,2023-04-02,Active,employee056@example.com
+EMP057,Krishna Kumar,Operations,Executive,Delhi,2022-05-23,Inactive,employee057@example.com
+EMP058,Shaurya Mehta,Operations,Coordinator,Faridabad,2025-10-23,Inactive,employee058@example.com
+EMP059,Riya Mehta,HR,Analyst,Gurugram,2023-06-19,Active,employee059@example.com
+EMP060,Shaurya Sharma,Operations,Analyst,Faridabad,2023-12-09,Active,employee060@example.com
+EMP061,Ananya Kumar,HR,Specialist,Gurugram,2024-02-28,On Leave,employee061@example.com
+EMP062,Krishna Yadav,Finance,Analyst,Faridabad,2022-01-04,Active,employee062@example.com
+EMP063,Riya Singh,Finance,Executive,Faridabad,2022-05-24,On Leave,employee063@example.com
+EMP064,Ananya Malhotra,Operations,Executive,Gurugram,2026-01-14,On Leave,employee064@example.com
+EMP065,Kiara Yadav,Sales,Coordinator,Faridabad,2023-10-31,Active,employee065@example.com
+EMP066,Atharv Jain,HR,Associate,Noida,2024-05-11,Active,employee066@example.com
+EMP067,Ira Gupta,Sales,Specialist,Delhi,2024-04-11,Active,employee067@example.com
+EMP068,Aarav Yadav,IT,Executive,Noida,2024-05-30,Active,employee068@example.com
+EMP069,Avni Mehta,,Manager,Faridabad,2024-06-24,Active,employee069@example.com
+EMP070,Kiara Rao,HR,Coordinator,Noida,2025-09-11,Active,employee070@example.com
+EMP071,Kiara Malhotra,Finance,Executive,Gurugram,2026-08-04,Inactive,employee071@example.com
+EMP072,Ishaan Yadav,Sales,Associate,Noida,2022-10-29,Active,employee072@example.com
+EMP073,Ishaan Rao,Operations,Specialist,Gurugram,2024-07-21,Active,employee073@example.com
+EMP074,Meera Singh,Sales,Coordinator,Faridabad,2024-10-09,Active,employee074@example.com
+EMP075,Arjun Sharma,Operations,Analyst,Faridabad,2023-03-25,Active,employee075@example.com
+EMP076,Kiara Rao,Sales,Analyst,Noida,2022-09-06,Active,employee076@example.com
+EMP077,Saanvi Jain,IT,Specialist,Delhi,2026-03-27,On Leave,employee077@example.com
+EMP078,Avni Jain,Operations,Manager,Faridabad,2022-11-22,Active,employee078@example.com
+EMP079,Myra Rao,Sales,Executive,Noida,2025-07-29,Active,employee079@example.com
+EMP080,Kiara Rao,Operations,Coordinator,Noida,2023-07-17,Active,employee080@example.com
+EMP081,Atharv Singh,Operations,Executive,Delhi,2023-10-17,On Leave,employee081@example.com
+EMP082,Aditya Gupta,IT,Associate,Noida,2024-02-24,Active,employee082@example.com
+EMP083,Krishna Verma,IT,Manager,Faridabad,2023-11-09,Active,employee083@example.com
+EMP084,Aadhya Sharma,Sales,Associate,Faridabad,2024-03-08,On Leave,employee084@example.com
+EMP085,Meera Sharma,Sales,Specialist,Faridabad,2024-09-03,Active,employee085@example.com
+EMP086,Diya Yadav,Finance,Manager,Faridabad,2025-01-07,Active,employee086@example.com
+EMP087,Riya Malhotra,Operations,Associate,Faridabad,2023-03-26,Active,employee087@example.com
+EMP088,Myra Sharma,Operations,Manager,Delhi,2025-10-01,Active,employee088@example.com
+EMP089,Ira Gupta,Finance,Manager,Noida,2025-06-28,Active,employee089@example.com
+EMP090,Ira Malhotra,Operations,Specialist,Gurugram,2022-06-21,Active,employee090@example.com
+EMP091,Arjun Rao,Sales,Associate,Gurugram,2023-06-17,Active,employee091@example.com
+EMP092,Krishna Rao,Finance,Executive,Delhi,2026-04-08,Active,employee092@example.com
+EMP093,Shaurya Kumar,HR,Executive,Gurugram,2024-08-21,Active,employee093@example.com
+EMP094,Riya Sharma,IT,Executive,Noida,2025-08-24,Active,employee094@example.com
+EMP095,Vivaan Sharma,IT,Associate,Noida,2022-02-11,Active,employee095@example.com
+EMP096,Ishaan Gupta,IT,Manager,Gurugram,2025-03-01,On Leave,employee096@example.com
+EMP097,Saanvi Yadav,Sales,Executive,Noida,2025-05-25,Active,employee097@example.com
+EMP098,Vihaan Gupta,Finance,Executive,Gurugram,2025-03-31,Active,employee098@example.com
+EMP099,Atharv Malhotra,HR,Coordinator,Faridabad,2024-03-23,On Leave,employee099@example.com
+EMP100,Krishna Verma,Sales,Specialist,Noida,2022-07-28,Active,employee100@example.com

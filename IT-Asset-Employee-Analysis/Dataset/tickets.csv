@@ -1,0 +1,201 @@
+ticket_id,employee_id,created_date,issue_category,issue_description,priority,assigned_team,ticket_status,resolution_hours
+TKT0001,EMP007,2026-09-04,Printer,Print quality issue,Critical,IT Helpdesk,In Progress,
+TKT0002,EMP037,2026-03-24,Hardware,Keyboard not working,High,IT Helpdesk,Closed,43.5
+TKT0003,EMP029,2026-06-28,Email,Mailbox access issue,Low,Application Support,Pending,
+TKT0004,EMP031,2026-02-11,Email,Outlook not syncing,High,Application Support,Closed,1.8
+TKT0005,EMP019,2026-01-20,Software,Software installation request,High,Network Team,Closed,39.9
+TKT0006,EMP058,2026-01-03,Access,Password reset,Medium,Infrastructure,In Progress,
+TKT0007,EMP071,2026-11-08,Printer,Paper jam,Medium,IT Helpdesk,Closed,5.8
+TKT0008,EMP007,2026-08-03,Software,Application crash,Low,Network Team,Closed,30.1
+TKT0009,EMP077,2026-01-09,Access,Shared folder access,Low,Network Team,Closed,27.8
+TKT0010,EMP001,2026-06-30,Access,Shared folder access,High,Application Support,Closed,20.3
+TKT0011,EMP009,2026-10-06,Access,Shared folder access,Low,Network Team,Closed,47.4
+TKT0012,EMP006,2026-07-18,Printer,Paper jam,High,Application Support,Pending,
+TKT0013,EMP009,2026-05-04,Network,Wi-Fi connectivity issue,High,Application Support,Open,
+TKT0014,EMP018,2026-06-30,Hardware,Keyboard not working,High,Network Team,Closed,39.1
+TKT0015,EMP090,2026-11-20,Email,Email delivery failure,High,Network Team,Closed,6.9
+TKT0016,EMP005,2026-04-14,Network,Wi-Fi connectivity issue,Medium,Application Support,Closed,10.0
+TKT0017,EMP066,2026-10-06,Email,Email delivery failure,Low,Application Support,Closed,2.2
+TKT0018,EMP100,2026-06-19,Hardware,Monitor display issue,High,Network Team,Closed,38.5
+TKT0019,EMP050,2026-04-06,Network,LAN not working,High,Network Team,Closed,24.1
+TKT0020,EMP999,2026-11-05,Email,Outlook not syncing,Medium,Application Support,Pending,
+TKT0021,EMP014,2026-06-17,Hardware,System overheating,Medium,Network Team,Open,
+TKT0022,EMP022,2026-08-16,hardware,Paper jam,Medium,Network Team,Closed,2.5
+TKT0023,EMP036,2026-01-30,Printer,Paper jam,Medium,Infrastructure,Closed,30.8
+TKT0024,EMP004,2026-11-08,Software,Slow application,Low,IT Helpdesk,Open,
+TKT0025,EMP031,2026-07-07,Printer,Printer offline,Medium,Network Team,Closed,45.6
+TKT0026,EMP048,2026-08-16,Network,VPN connection failure,Medium,Network Team,Open,
+TKT0027,EMP041,2026-05-23,Printer,Print quality issue,Low,Network Team,Closed,5.9
+TKT0028,EMP072,2026-05-15,Hardware,Monitor display issue,Medium,Application Support,In Progress,
+TKT0029,EMP089,2026-04-13,Email,Mailbox access issue,Low,Network Team,Closed,41.0
+TKT0030,EMP012,2026-06-13,Printer,Print quality issue,Low,Application Support,Open,
+TKT0031,EMP039,2026-11-23,Software,Software installation request,Low,Infrastructure,Closed,17.7
+TKT0032,EMP018,2026-09-10,Software,Operating system error,Medium,Infrastructure,Closed,26.8
+TKT0033,EMP079,2026-02-03,Hardware,Monitor display issue,Medium,Network Team,Closed,48.0
+TKT0034,,2026-03-06,Hardware,Laptop not starting,Medium,Application Support,Pending,
+TKT0035,EMP017,2026-11-24,Access,Password reset,Medium,IT Helpdesk,Closed,37.0
+TKT0036,EMP016,2026-03-20,Access,Shared folder access,Medium,Application Support,Closed,8.2
+TKT0037,EMP011,2026-04-11,Network,VPN connection failure,Medium,IT Helpdesk,Closed,26.7
+TKT0038,EMP065,2026-03-28,Printer,Printer offline,High,Application Support,Closed,28.1
+TKT0039,EMP073,2026-01-15,Hardware,System overheating,High,Network Team,Closed,45.6
+TKT0040,EMP080,2026-01-16,Printer,Paper jam,Medium,Application Support,Closed,30.3
+TKT0041,EMP062,2026-07-27,Software,Application crash,Low,Network Team,Closed,4.0
+TKT0042,EMP062,2026-04-15,Email,Email delivery failure,Medium,Application Support,Closed,7.3
+TKT0043,EMP052,2026-07-09,Software,Software installation request,Medium,Application Support,Closed,5.5
+TKT0044,EMP058,2026-03-14,Software,Slow application,High,Network Team,Closed,14.3
+TKT0045,EMP032,2026-06-17,Software,Operating system error,Low,Infrastructure,Pending,
+TKT0046,EMP064,2026-08-28,Access,Password reset,Low,Network Team,Closed,15.2
+TKT0047,EMP065,2026-05-04,Email,Outlook not syncing,Medium,Network Team,Closed,17.3
+TKT0048,EMP037,2026-01-05,Access,Account locked,Low,Application Support,In Progress,
+TKT0049,EMP094,2026-07-26,Network,VPN connection failure,Medium,Application Support,Closed,19.5
+TKT0050,EMP010,2026-09-16,Email,Email delivery failure,High,IT Helpdesk,Closed,26.6
+TKT0051,EMP017,2026-07-21,Hardware,System overheating,High,Infrastructure,Closed,47.4
+TKT0052,EMP078,2026-07-25,Access,Password reset,High,Network Team,Closed,2.7
+TKT0053,EMP067,2026-03-18,Email,Mailbox access issue,Critical,Application Support,Closed,25.0
+TKT0054,EMP021,2026-11-12,Email,Mailbox access issue,Medium,Network Team,Open,
+TKT0055,EMP091,2026-06-03,Access,Account locked,High,Network Team,Closed,1.3
+TKT0056,EMP075,2026-11-19,Network,VPN connection failure,High,Network Team,Closed,23.0
+TKT0057,EMP022,2026-11-19,Access,Account locked,Low,Infrastructure,Open,
+TKT0058,EMP005,2026-02-26,Access,Account locked,Low,Infrastructure,Closed,21.4
+TKT0059,EMP053,2026-11-10,Access,Shared folder access,High,Infrastructure,Pending,
+TKT0060,EMP067,2026-10-15,Software,Slow application,Medium,Infrastructure,Closed,32.0
+TKT0061,EMP059,2026-06-25,Access,Shared folder access,High,Application Support,Closed,32.6
+TKT0062,EMP079,2026-04-09,Email,Mailbox access issue,Medium,Infrastructure,Pending,
+TKT0063,EMP039,2026-04-17,Network,Slow internet,Medium,Application Support,Open,
+TKT0064,EMP072,2026-05-21,Printer,Print quality issue,Medium,Network Team,Closed,27.7
+TKT0065,EMP045,2026-05-29,Software,Application crash,Medium,Network Team,Closed,45.9
+TKT0066,EMP084,2026-09-03,Network,LAN not working,Critical,Application Support,Closed,39.8
+TKT0067,EMP018,2026-11-12,Network Issue,Keyboard not working,Medium,Infrastructure,Open,
+TKT0068,EMP082,2026-01-27,Software,Slow application,Low,Infrastructure,Closed,16.2
+TKT0069,EMP001,2026-03-22,Access,Account locked,Medium,Infrastructure,Closed,44.9
+TKT0070,EMP097,2026-06-14,Network,Wi-Fi connectivity issue,High,Infrastructure,Closed,3.3
+TKT0071,EMP069,2026-01-20,Printer,Printer offline,Medium,Infrastructure,In Progress,
+TKT0072,EMP005,2026-09-11,Email,Mailbox access issue,High,IT Helpdesk,Closed,36.1
+TKT0073,EMP039,2026-11-05,Access,Account locked,Medium,Network Team,Closed,47.2
+TKT0074,EMP018,2026-08-28,Access,Account locked,Low,Network Team,Closed,38.9
+TKT0075,EMP083,2026-04-06,Network,LAN not working,Medium,Infrastructure,Closed,16.5
+TKT0076,EMP023,2026-11-24,Access,Account locked,Medium,IT Helpdesk,In Progress,
+TKT0077,EMP052,2026-02-18,Printer,Paper jam,Critical,IT Helpdesk,Closed,7.2
+TKT0078,EMP034,2026-05-01,Email,Mailbox access issue,Medium,IT Helpdesk,Closed,13.2
+TKT0079,EMP034,2026-07-04,Printer,Printer offline,High,Network Team,Open,
+TKT0080,EMP040,2026-07-27,Software,Operating system error,High,Application Support,Open,
+TKT0081,EMP048,2026-04-24,Access,Password reset,Medium,Application Support,Closed,6.8
+TKT0082,EMP054,2026-10-09,Printer,Print quality issue,High,Infrastructure,In Progress,
+TKT0083,EMP098,2026-11-02,Software,Application crash,Medium,Application Support,In Progress,
+TKT0084,EMP010,2026-02-27,Access,Shared folder access,Medium,Infrastructure,Closed,26.5
+TKT0085,EMP022,2026-09-24,Network,Slow internet,Low,Network Team,Closed,32.8
+TKT0086,EMP008,2026-03-09,Email,Outlook not syncing,Medium,Application Support,Closed,22.2
+TKT0087,EMP093,2026-07-22,Hardware,Keyboard not working,Medium,IT Helpdesk,Closed,0.6
+TKT0088,EMP055,2026-02-02,Network,Wi-Fi connectivity issue,,Network Team,Closed,3.4
+TKT0089,EMP005,2026-07-29,Network,Slow internet,Medium,Network Team,Closed,6.9
+TKT0090,EMP058,2026-07-12,Email,Email delivery failure,Low,Application Support,Closed,46.3
+TKT0091,EMP016,2026-10-03,Software,Software installation request,High,IT Helpdesk,Closed,6.5
+TKT0092,EMP039,2026-10-06,Email,Outlook not syncing,Medium,Application Support,Closed,18.5
+TKT0093,EMP020,2026-04-07,Network,Wi-Fi connectivity issue,Low,Network Team,Pending,
+TKT0094,EMP079,2026-05-04,Hardware,Laptop not starting,Medium,IT Helpdesk,Closed,5.3
+TKT0095,EMP032,2026-01-23,Printer,Printer offline,High,IT Helpdesk,Closed,11.6
+TKT0096,EMP018,2026-05-29,Access,Shared folder access,Medium,Application Support,Closed,44.0
+TKT0097,EMP031,2026-03-15,Network,VPN connection failure,Medium,Application Support,Pending,
+TKT0098,EMP008,2026-10-30,Access,Password reset,Medium,Network Team,In Progress,
+TKT0099,EMP072,2026-01-25,Email,Email delivery failure,High,Application Support,Pending,
+TKT0100,EMP090,2026-07-29,Email,Email delivery failure,Medium,Infrastructure,Closed,18.4
+TKT0101,EMP039,2026-03-15,Printer,Printer offline,Medium,Network Team,In Progress,
+TKT0102,EMP072,2026-03-10,Access,Account locked,Medium,Network Team,Closed,12.6
+TKT0103,EMP048,2026-10-02,Hardware,Keyboard not working,Low,Network Team,Open,
+TKT0104,EMP087,2026-11-05,Access,Shared folder access,High,Infrastructure,Closed,4.0
+TKT0105,EMP062,2026-06-20,Software,Software installation request,Critical,IT Helpdesk,Closed,43.7
+TKT0106,EMP096,2026-05-05,Email,Email delivery failure,Medium,Infrastructure,Open,
+TKT0107,EMP071,2026-05-25,Network,LAN not working,Medium,Application Support,Closed,25.8
+TKT0108,EMP066,2026-08-27,Email,Mailbox access issue,High,Application Support,Closed,47.1
+TKT0109,EMP027,2026-06-10,Network,VPN connection failure,High,IT Helpdesk,Closed,27.2
+TKT0110,EMP034,2026-10-27,Access,Password reset,Low,Infrastructure,Closed,20.3
+TKT0111,EMP049,2026-05-06,Access,Shared folder access,Medium,Network Team,Closed,31.6
+TKT0112,EMP093,2026-09-09,Printer,Paper jam,Low,Network Team,Closed,35.3
+TKT0113,EMP024,2026-11-25,Access,Shared folder access,Low,IT Helpdesk,Pending,
+TKT0114,EMP086,2026-01-04,Hardware,Keyboard not working,Low,Infrastructure,Closed,40.5
+TKT0115,EMP002,2026-09-16,Software,Slow application,High,IT Helpdesk,Closed,3.4
+TKT0116,EMP001,2026-10-10,Access,Shared folder access,Medium,Application Support,Closed,1.3
+TKT0117,EMP003,2026-08-09,Access,Password reset,Low,IT Helpdesk,In Progress,
+TKT0118,EMP068,2026-05-04,Software,Operating system error,Medium,Network Team,Closed,25.5
+TKT0119,EMP011,2026-07-27,EMAIL,VPN connection failure,Medium,IT Helpdesk,Closed,12.1
+TKT0120,EMP084,2026-01-17,Printer,Print quality issue,Medium,IT Helpdesk,Closed,18.5
+TKT0121,EMP090,2026-02-12,Software,Operating system error,Medium,IT Helpdesk,Closed,21.1
+TKT0122,EMP068,2026-04-28,Hardware,Monitor display issue,Medium,IT Helpdesk,Closed,41.7
+TKT0123,EMP088,2026-10-06,Network,LAN not working,Low,Infrastructure,Closed,2.1
+TKT0124,EMP076,2026-07-23,Software,Operating system error,Low,Infrastructure,Pending,
+TKT0125,EMP073,2026-10-04,Email,Outlook not syncing,High,IT Helpdesk,Closed,36.4
+TKT0126,EMP065,2026-06-27,Printer,Printer offline,Medium,Network Team,Closed,21.3
+TKT0127,EMP100,2026-01-16,Network,Slow internet,Medium,Application Support,Closed,37.7
+TKT0128,EMP071,2026-08-10,Email,Mailbox access issue,Low,Application Support,Closed,28.3
+TKT0129,EMP032,2026-02-07,Printer,Print quality issue,High,Infrastructure,Closed,7.8
+TKT0130,EMP095,2026-06-12,Email,Mailbox access issue,Medium,Application Support,Closed,4.8
+TKT0131,EMP014,2026-02-14,Software,Slow application,Low,IT Helpdesk,Closed,21.8
+TKT0132,EMP046,2026-02-17,Access,Account locked,Low,Network Team,Closed,37.8
+TKT0133,EMP050,2026-10-14,Hardware,Keyboard not working,Medium,Infrastructure,In Progress,
+TKT0134,EMP088,2026-03-28,Email,Mailbox access issue,Low,Infrastructure,Closed,14.8
+TKT0135,EMP056,2026-08-04,Network,LAN not working,Medium,Infrastructure,Closed,37.7
+TKT0136,EMP093,2026-09-11,Printer,Printer offline,Low,IT Helpdesk,Closed,9.8
+TKT0137,EMP051,2026-11-14,Network,Slow internet,Medium,Infrastructure,Closed,41.5
+TKT0138,EMP039,2026-11-05,Network,VPN connection failure,Medium,Infrastructure,Pending,
+TKT0139,EMP051,2026-05-30,Network,Slow internet,Critical,Infrastructure,Open,
+TKT0140,EMP042,2026-05-24,Email,Mailbox access issue,Medium,Infrastructure,In Progress,
+TKT0141,EMP076,2026-04-03,Access,Shared folder access,Low,Network Team,Open,
+TKT0142,EMP091,2026-08-13,Software,Application crash,High,Network Team,In Progress,
+TKT0143,EMP087,2026-03-13,Email,Email delivery failure,Low,Network Team,Closed,12.0
+TKT0144,EMP049,2026-08-18,Hardware,Monitor display issue,Medium,Network Team,Pending,
+TKT0145,EMPABC,2026-07-04,Hardware,Laptop not starting,Low,Infrastructure,Open,
+TKT0146,EMP085,2026-07-01,Printer,Print quality issue,Critical,Network Team,Closed,29.6
+TKT0147,EMP097,2026-08-09,Network,VPN connection failure,Medium,Infrastructure,Closed,5.2
+TKT0148,EMP058,2026-07-20,Network,VPN connection failure,Medium,IT Helpdesk,Closed,32.8
+TKT0149,EMP062,2026-06-01,Hardware,Laptop not starting,High,Infrastructure,Closed,46.2
+TKT0150,EMP045,2026-06-25,Network,Slow internet,Medium,IT Helpdesk,Closed,10.3
+TKT0151,EMP057,2026-08-20,Printer,Print quality issue,Low,Application Support,Closed,14.8
+TKT0152,EMP083,2026-03-26,Hardware,Keyboard not working,Medium,Infrastructure,Pending,
+TKT0153,EMP043,2026-08-07,Access,Password reset,High,Infrastructure,Pending,
+TKT0154,EMP024,2026-08-10,Printer,Printer offline,Medium,Network Team,Closed,35.5
+TKT0155,EMP050,2026-04-20,Hardware,Laptop not starting,Medium,Infrastructure,Closed,36.2
+TKT0156,EMP047,2026-04-11,Network,Slow internet,Medium,Application Support,Closed,13.0
+TKT0157,EMP077,2026-11-09,Email,Mailbox access issue,High,Infrastructure,Closed,5.9
+TKT0158,EMP087,2026-06-02,Printer,Print quality issue,Low,Infrastructure,In Progress,
+TKT0159,EMP041,2026-05-03,Hardware,Keyboard not working,Medium,Network Team,Closed,9.2
+TKT0160,EMP077,2026-10-22,Software,Software installation request,Medium,Network Team,Closed,9.3
+TKT0161,EMP037,2026-04-06,Software,Application crash,High,IT Helpdesk,Closed,21.9
+TKT0162,EMP063,2026-04-10,Software,Slow application,Medium,Network Team,In Progress,
+TKT0163,EMP054,2026-08-16,Printer,Printer offline,High,Infrastructure,Closed,4.4
+TKT0164,EMP038,2026-05-21,Hardware,Monitor display issue,Medium,Network Team,Closed,14.2
+TKT0165,EMP071,2026-02-27,Access,Shared folder access,High,Application Support,Closed,13.2
+TKT0166,EMP070,2026-08-14,Hardware,Laptop not starting,High,Infrastructure,Closed,47.5
+TKT0167,EMP039,2026-08-19,Hardware,Laptop not starting,Medium,IT Helpdesk,Closed,41.5
+TKT0168,EMP100,2026-04-18,Software,Operating system error,High,Network Team,In Progress,
+TKT0169,EMP022,2026-03-13,Access,Password reset,High,Application Support,In Progress,
+TKT0170,EMP069,2026-11-02,Network,LAN not working,Medium,Application Support,Closed,15.9
+TKT0171,EMP066,2026-02-18,Printer,Paper jam,High,Application Support,Closed,36.1
+TKT0172,EMP084,2026-03-09,Software,Software installation request,High,Network Team,Closed,34.3
+TKT0173,EMP063,2026-10-23,Software,Slow application,Medium,IT Helpdesk,Closed,30.3
+TKT0174,EMP052,2026-05-23,Printer ,Account locked,Medium,Network Team,Open,
+TKT0175,EMP042,2026-01-02,Access,Shared folder access,Low,Network Team,In Progress,
+TKT0176,EMP082,2026-07-03,Printer,Print quality issue,Medium,Network Team,In Progress,
+TKT0177,EMP028,2026-05-18,Email,Email delivery failure,Medium,Network Team,Closed,14.0
+TKT0178,EMP044,2026-01-25,Printer,Paper jam,Low,Infrastructure,Closed,30.2
+TKT0179,EMP057,2026-01-01,Email,Mailbox access issue,Medium,Infrastructure,Pending,
+TKT0180,EMP084,2026-03-23,Network,LAN not working,Low,Application Support,In Progress,
+TKT0181,EMP033,2026-07-10,Hardware,Keyboard not working,Low,Application Support,Open,
+TKT0182,EMP093,2026-04-30,Printer,Printer offline,Low,Network Team,Closed,4.8
+TKT0183,EMP010,2026-10-31,Software,Application crash,Low,Application Support,Closed,32.8
+TKT0184,EMP016,2026-03-09,Email,Outlook not syncing,High,IT Helpdesk,Closed,11.4
+TKT0185,EMP014,2026-07-08,Network,VPN connection failure,Medium,Infrastructure,In Progress,
+TKT0186,EMP083,2026-03-15,Printer,Print quality issue,High,Network Team,Closed,27.3
+TKT0187,EMP045,2026-04-20,Printer,Paper jam,Medium,Network Team,Closed,7.7
+TKT0188,EMP028,2026-02-21,Hardware,Monitor display issue,Medium,Network Team,Closed,6.3
+TKT0189,EMP041,2026-05-07,Software,Operating system error,High,IT Helpdesk,Closed,4.5
+TKT0190,EMP085,2026-04-16,Network,Slow internet,Medium,IT Helpdesk,Closed,24.7
+TKT0191,EMP031,2026-07-17,Email,Email delivery failure,Low,IT Helpdesk,Closed,24.2
+TKT0192,EMP047,2026-03-09,Network,Slow internet,Medium,Infrastructure,Closed,40.4
+TKT0193,EMP098,2026-02-07,Email,Mailbox access issue,Medium,IT Helpdesk,Closed,3.7
+TKT0194,EMP051,2026-05-27,Access,Account locked,Medium,Network Team,Closed,24.3
+TKT0195,EMP011,2026-10-02,Printer,Printer offline,Medium,Infrastructure,Closed,7.8
+TKT0196,EMP020,2026-06-17,Access,Shared folder access,High,IT Helpdesk,Closed,30.6
+TKT0197,EMP040,2026-08-12,Printer,Printer offline,Low,IT Helpdesk,Open,
+TKT0198,EMP056,2026-08-21,Hardware,Keyboard not working,Low,Infrastructure,Closed,3.1
+TKT0199,EMP090,2026-03-25,Hardware,System overheating,Low,Infrastructure,Closed,17.0
+TKT0200,EMP096,2026-03-02,Network,Wi-Fi connectivity issue,Medium,Network Team,In Progress,
